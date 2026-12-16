@@ -1,0 +1,15 @@
+[
+  {"name": "Simon Willison", "url": "https://simonwillison.net/atom/entries/"},
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "iconURL": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.png",
+    "tintHex": "#FFD21E"
+  },
+  {
+    "name": "Ars Technica AI",
+    "url": "https://arstechnica.com/ai/feed/",
+    "iconURL": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+    "tintHex": "#FF5522"
+  }
+]
